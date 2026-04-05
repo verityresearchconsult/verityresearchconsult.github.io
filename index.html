@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verity Research Consult | Evidence-Based Research for Development</title>
+  <meta name="description" content="Verity Research Consult: Evidence-Based Research for Development. Based in Kumasi, Ghana. Academic research support, data analysis, thesis support, business research, and research training." />
+  <meta name="keywords" content="research consultancy Ghana, data analysis Kumasi, thesis support, academic research, business research, Verity Research Consult" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Verity Research Consult",
+    "description": "Evidence-Based Research for Development. Academic research support, data analysis, thesis support, business research, and research training.",
+    "url": "https://verityresearchconsult.github.io",
+    "telephone": "+233544444141",
+    "email": "verityresearchconsult@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kumasi",
+      "addressRegion": "Ashanti Region",
+      "addressCountry": "Ghana",
+      "postalCode": "AT-1629-0981"
+    },
+    "sameAs": [
+      "https://www.instagram.com/verity_research_consult?igsh=ZnhmMTU1M2c3OHpi",
+      "https://www.facebook.com/share/1DtRnNwz5J/",
+      "https://www.linkedin.com/in/verity-research-consult/"
+    ],
+    "serviceType": ["Academic Research Support", "Thesis & Dissertation Support", "Data Analysis", "Business Research", "Research Training", "Manuscript Drafting"]
+  }
+  </script>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'GA_MEASUREMENT_ID');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "CLARITY_PROJECT_ID");
+  </script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0D2359;
+      --navy-deep: #081640;
+      --navy-mid: #1a3a7a;
+      --gold: #F5A623;
+      --gold-light: #FFD166;
+      --gold-pale: #FFF4DC;
+      --white: #FFFFFF;
+      --off-white: #F8F9FC;
+      --text: #1C2340;
+      --text-muted: #5A6382;
+      --border: rgba(13,35,89,0.1);
+      --shadow: 0 4px 32px rgba(13,35,89,0.12);
+      --shadow-gold: 0 8px 40px rgba(245,166,35,0.25);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* ──────────────── NAV ──────────────── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(8, 22, 64, 0.97);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(245,166,35,0.2);
+      padding: 0 5%;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 72px;
+      transition: all 0.3s ease;
+    }
+
+    .nav-logo {
+      display: flex; align-items: center; gap: 12px;
+      text-decoration: none;
+    }
+
+    .nav-logo img { height: 56px; width: 56px; object-fit: contain; }
+
+    .nav-logo-text {
+      display: flex; flex-direction: column; line-height: 1.1;
+    }
+
+    .nav-logo-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem; font-weight: 700;
+      color: var(--white); letter-spacing: 0.5px;
+    }
+
+    .nav-logo-sub {
+      font-size: 0.62rem; font-weight: 500; letter-spacing: 2px;
+      color: var(--gold); text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex; align-items: center; gap: 36px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none; color: rgba(255,255,255,0.8);
+      font-size: 0.88rem; font-weight: 500; letter-spacing: 0.3px;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--gold); }
+
+    .nav-cta {
+      background: var(--gold) !important;
+      color: var(--navy-deep) !important;
+      padding: 9px 22px !important;
+      border-radius: 6px;
+      font-weight: 600 !important;
+      transition: background 0.2s, transform 0.15s !important;
+    }
+
+    .nav-cta:hover { background: var(--gold-light) !important; transform: translateY(-1px); }
+
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      cursor: pointer; padding: 8px;
+    }
+
+    .hamburger span {
+      width: 24px; height: 2px;
+      background: var(--white); border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    /* ──────────────── HERO ──────────────── */
+    #hero {
+      min-height: 90vh;
+      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 50%, #1a3a8a 100%);
+      position: relative; overflow: hidden;
+      display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 40px;
+      padding: 100px 5% 60px;
+    }
+
+    .hero-bg-pattern {
+      position: absolute; inset: 0; opacity: 0.06;
+      background-image:
+        repeating-linear-gradient(0deg, transparent, transparent 60px, rgba(255,255,255,0.4) 60px, rgba(255,255,255,0.4) 61px),
+        repeating-linear-gradient(90deg, transparent, transparent 60px, rgba(255,255,255,0.4) 60px, rgba(255,255,255,0.4) 61px);
+    }
+
+    .hero-glow {
+      position: absolute;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(245,166,35,0.18) 0%, transparent 70%);
+      top: -100px; right: -100px;
+      border-radius: 50%;
+    }
+
+    .hero-glow-2 {
+      position: absolute;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(245,166,35,0.1) 0%, transparent 70%);
+      bottom: -50px; left: 20%;
+      border-radius: 50%;
+    }
+
+    .hero-content {
+      position: relative; z-index: 2;
+      max-width: 680px;
+    }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(245,166,35,0.15);
+      border: 1px solid rgba(245,166,35,0.35);
+      padding: 6px 16px; border-radius: 100px;
+      font-size: 0.78rem; font-weight: 600; letter-spacing: 1.5px;
+      color: var(--gold); text-transform: uppercase;
+      margin-bottom: 28px;
+      animation: fadeSlideUp 0.6s ease both;
+    }
+
+    .hero-badge::before {
+      content: ''; width: 6px; height: 6px;
+      background: var(--gold); border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.4); }
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+      font-weight: 900; line-height: 1.1;
+      color: var(--white); margin-bottom: 24px;
+      animation: fadeSlideUp 0.6s 0.1s ease both;
+    }
+
+    .hero-title span { color: var(--gold); }
+
+    .hero-tagline {
+      font-size: 1.15rem; font-weight: 300;
+      color: rgba(255,255,255,0.75);
+      line-height: 1.7; margin-bottom: 40px;
+      animation: fadeSlideUp 0.6s 0.2s ease both;
+    }
+
+    .hero-actions {
+      display: flex; gap: 16px; flex-wrap: wrap;
+      animation: fadeSlideUp 0.6s 0.3s ease both;
+    }
+
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--gold);
+      color: var(--navy-deep);
+      padding: 14px 32px; border-radius: 8px;
+      font-weight: 700; font-size: 0.95rem;
+      text-decoration: none; letter-spacing: 0.3px;
+      transition: all 0.2s;
+      box-shadow: var(--shadow-gold);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 48px rgba(245,166,35,0.4);
+    }
+
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 8px;
+      border: 1.5px solid rgba(255,255,255,0.35);
+      color: var(--white);
+      padding: 14px 32px; border-radius: 8px;
+      font-weight: 500; font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .hero-stats {
+      position: absolute; bottom: 60px; right: 5%;
+      display: flex; gap: 48px;
+      animation: fadeSlideUp 0.6s 0.4s ease both;
+      z-index: 2;
+    }
+
+    .stat {
+      text-align: center;
+    }
+
+    .stat-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem; font-weight: 900;
+      color: var(--gold); line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.75rem; font-weight: 500;
+      color: rgba(255,255,255,0.6);
+      text-transform: uppercase; letter-spacing: 1px;
+      margin-top: 4px;
+    }
+
+    .hero-image {
+      position: relative; z-index: 2;
+      animation: fadeSlideUp 0.6s 0.5s ease both;
+    }
+
+    .hero-image img {
+      width: 100%; height: auto;
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      object-fit: cover;
+    }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ──────────────── SECTIONS ──────────────── */
+    section { padding: 80px 5%; }
+
+    .section-label {
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 3px;
+      color: var(--gold); text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 700; color: var(--navy-deep);
+      line-height: 1.2; margin-bottom: 16px;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem; color: var(--text-muted);
+      line-height: 1.7; max-width: 580px;
+    }
+
+    /* ──────────────── ABOUT ──────────────── */
+    #about { background: var(--off-white); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px; align-items: center;
+      margin-top: 60px;
+    }
+
+    .about-image-block {
+      position: relative;
+    }
+
+    .about-image-card {
+      background: linear-gradient(135deg, var(--navy-deep), var(--navy-mid));
+      border-radius: 20px;
+      padding: 56px 40px;
+      text-align: center;
+      position: relative; overflow: hidden;
+    }
+
+    .about-image-card::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .about-logo-big {
+      width: 180px; height: 180px; object-fit: contain;
+      margin-bottom: 32px; position: relative; z-index: 1;
+    }
+
+    .about-card-sub {
+      color: var(--gold);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.85rem; font-weight: 500;
+      letter-spacing: 1px; text-transform: uppercase;
+      margin-top: 10px; position: relative; z-index: 1;
+    }
+
+    .about-float-tag {
+      position: absolute; right: -20px; top: 40px;
+      background: var(--gold);
+      color: var(--navy-deep);
+      padding: 10px 20px; border-radius: 100px;
+      font-size: 0.8rem; font-weight: 700;
+      box-shadow: var(--shadow-gold);
+    }
+
+    .about-text h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem; font-weight: 700;
+      color: var(--navy-deep); margin-bottom: 16px;
+    }
+
+    .about-text p {
+      color: var(--text-muted);
+      line-height: 1.8; margin-bottom: 20px;
+      font-size: 0.98rem;
+    }
+
+    .about-pills {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px;
+    }
+
+    .pill {
+      background: var(--navy-deep);
+      color: var(--white);
+      padding: 7px 18px; border-radius: 100px;
+      font-size: 0.8rem; font-weight: 500;
+    }
+
+    .pill-gold {
+      background: var(--gold-pale);
+      color: var(--navy-deep);
+      border: 1px solid rgba(245,166,35,0.3);
+    }
+
+    /* ──────────────── SERVICES ──────────────── */
+    #services { background: var(--white); }
+
+    .services-intro {
+      display: flex; justify-content: space-between;
+      align-items: flex-end; margin-bottom: 60px; flex-wrap: wrap; gap: 24px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 30px;
+      position: relative; overflow: hidden;
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--navy), var(--gold));
+      transform: scaleX(0); transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover {
+      border-color: rgba(245,166,35,0.3);
+      box-shadow: var(--shadow);
+      transform: translateY(-4px);
+    }
+
+    .service-card:hover::before { transform: scaleX(1); }
+
+    .service-icon {
+      width: 56px; height: 56px;
+      background: linear-gradient(135deg, var(--navy-deep), var(--navy-mid));
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; margin-bottom: 22px;
+    }
+
+    .service-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem; font-weight: 700;
+      color: var(--navy-deep); margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.9rem; line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .service-tags {
+      display: flex; flex-wrap: wrap; gap: 6px;
+    }
+
+    .stag {
+      background: var(--off-white);
+      color: var(--navy);
+      font-size: 0.72rem; font-weight: 600; letter-spacing: 0.3px;
+      padding: 4px 12px; border-radius: 100px;
+    }
+
+    /* ──────────────── WHY ──────────────── */
+    #why {
+      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 100%);
+      position: relative; overflow: hidden;
+    }
+
+    #why::before {
+      content: ''; position: absolute; inset: 0;
+      background-image: radial-gradient(circle at 80% 20%, rgba(245,166,35,0.12) 0%, transparent 50%),
+                        radial-gradient(circle at 20% 80%, rgba(245,166,35,0.08) 0%, transparent 50%);
+    }
+
+    #why .section-label { color: var(--gold-light); }
+    #why .section-title { color: var(--white); }
+    #why .section-subtitle { color: rgba(255,255,255,0.65); }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px; margin-top: 60px;
+      position: relative; z-index: 1;
+    }
+
+    .why-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 32px;
+      display: flex; gap: 20px;
+      transition: background 0.2s;
+    }
+
+    .why-card:hover { background: rgba(255,255,255,0.1); }
+
+    .why-num {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.75rem; font-weight: 500;
+      color: var(--gold); letter-spacing: 1px;
+      flex-shrink: 0; margin-top: 4px;
+    }
+
+    .why-card h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem; font-weight: 700;
+      color: var(--white); margin-bottom: 8px;
+    }
+
+    .why-card p {
+      color: rgba(255,255,255,0.6);
+      font-size: 0.88rem; line-height: 1.7;
+    }
+
+    /* ──────────────── PROCESS ──────────────── */
+    #process { background: var(--white); }
+
+    .process-steps {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 0; margin-top: 60px; position: relative;
+    }
+
+    .process-steps::before {
+      content: '';
+      position: absolute; top: 36px; left: 12.5%; right: 12.5%; height: 2px;
+      background: linear-gradient(90deg, var(--navy), var(--gold));
+      z-index: 0;
+    }
+
+    .step {
+      text-align: center; position: relative; z-index: 1; padding: 0 20px;
+    }
+
+    .step-circle {
+      width: 72px; height: 72px;
+      background: var(--white);
+      border: 3px solid var(--navy);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem; font-weight: 900;
+      color: var(--navy);
+      margin: 0 auto 24px;
+      transition: all 0.2s;
+    }
+
+    .step:hover .step-circle {
+      background: var(--navy-deep);
+      color: var(--gold);
+      border-color: var(--gold);
+      transform: scale(1.08);
+    }
+
+    .step h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem; font-weight: 700;
+      color: var(--navy-deep); margin-bottom: 8px;
+    }
+
+    .step p {
+      color: var(--text-muted);
+      font-size: 0.84rem; line-height: 1.6;
+    }
+
+    /* ──────────────── CONTACT ──────────────── */
+    #contact { background: var(--off-white); }
+
+    .contact-wrapper {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 80px; margin-top: 60px; align-items: start;
+    }
+
+    .contact-info h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem; font-weight: 700;
+      color: var(--navy-deep); margin-bottom: 24px;
+    }
+
+    .contact-items { display: flex; flex-direction: column; gap: 20px; }
+
+    .contact-item {
+      display: flex; align-items: flex-start; gap: 16px;
+    }
+
+    .contact-icon {
+      width: 44px; height: 44px; flex-shrink: 0;
+      background: var(--navy-deep);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+    }
+
+    .contact-item-text strong {
+      display: block; font-size: 0.78rem;
+      font-weight: 700; letter-spacing: 1px;
+      text-transform: uppercase; color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+
+    .contact-item-text a, .contact-item-text span {
+      color: var(--navy-deep); font-size: 0.95rem;
+      text-decoration: none; font-weight: 500;
+    }
+
+    .contact-item-text a:hover { color: var(--gold); }
+
+    .social-section { margin-top: 36px; }
+
+    .social-section h4 {
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .socials {
+      display: flex; gap: 12px; flex-wrap: wrap;
+    }
+
+    .social-link {
+      display: flex; align-items: center; gap: 8px;
+      background: var(--navy-deep);
+      color: var(--white);
+      padding: 9px 18px; border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.82rem; font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .social-link:hover {
+      background: var(--gold);
+      color: var(--navy-deep);
+      transform: translateY(-2px);
+    }
+
+    /* contact form */
+    .contact-form {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-form h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem; font-weight: 700;
+      color: var(--navy-deep); margin-bottom: 28px;
+    }
+
+    .form-group { margin-bottom: 20px; }
+
+    .form-group label {
+      display: block;
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.5px;
+      color: var(--text-muted); margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.92rem;
+      color: var(--text);
+      background: var(--off-white);
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+      appearance: none;
+    }
+
+    .form-group textarea { resize: vertical; min-height: 100px; }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(13,35,89,0.08);
+      background: var(--white);
+    }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--navy-deep);
+      color: var(--white);
+      border: none; border-radius: 8px;
+      padding: 14px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem; font-weight: 700;
+      cursor: pointer; letter-spacing: 0.3px;
+      transition: all 0.2s;
+    }
+
+    .btn-submit:hover {
+      background: var(--gold);
+      color: var(--navy-deep);
+      transform: translateY(-1px);
+    }
+
+    .form-note {
+      text-align: center; margin-top: 14px;
+      font-size: 0.8rem; color: var(--text-muted);
+    }
+
+    /* ──────────────── FOOTER ──────────────── */
+    footer {
+      background: var(--navy-deep);
+      color: rgba(255,255,255,0.6);
+      padding: 64px 5% 32px;
+    }
+
+    .footer-top {
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 60px; margin-bottom: 60px;
+    }
+
+    .footer-brand p {
+      font-size: 0.88rem; line-height: 1.7;
+      margin: 16px 0 0;
+      color: rgba(255,255,255,0.5);
+    }
+
+    .footer-col h5 {
+      font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 2px; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 16px;
+    }
+
+    .footer-col ul { list-style: none; }
+
+    .footer-col ul li { margin-bottom: 10px; }
+
+    .footer-col ul li a {
+      text-decoration: none;
+      color: rgba(255,255,255,0.55);
+      font-size: 0.88rem;
+      transition: color 0.2s;
+    }
+
+    .footer-col ul li a:hover { color: var(--gold); }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 28px;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 16px;
+      font-size: 0.82rem;
+    }
+
+    .footer-bottom a {
+      color: rgba(255,255,255,0.4);
+      text-decoration: none; transition: color 0.2s;
+    }
+
+    .footer-bottom a:hover { color: var(--gold); }
+
+    /* ──────────────── WHATSAPP FAB ──────────────── */
+    .whatsapp-fab {
+      position: fixed; bottom: 28px; right: 28px;
+      width: 56px; height: 56px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      text-decoration: none;
+      box-shadow: 0 4px 24px rgba(37,211,102,0.45);
+      z-index: 999;
+      transition: all 0.2s;
+    }
+
+    .whatsapp-fab:hover { transform: scale(1.1); box-shadow: 0 8px 32px rgba(37,211,102,0.6); }
+
+    .whatsapp-fab svg { width: 28px; height: 28px; fill: white; }
+
+    /* ──────────────── MOBILE ──────────────── */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+
+      .nav-links.open {
+        display: flex; flex-direction: column;
+        position: fixed; top: 72px; left: 0; right: 0;
+        background: var(--navy-deep);
+        padding: 24px 5% 32px;
+        gap: 20px; z-index: 999;
+        border-bottom: 1px solid rgba(245,166,35,0.2);
+      }
+
+      .hero-stats { position: static; margin-top: 48px; justify-content: center; flex-wrap: wrap; gap: 32px; }
+      #hero { grid-template-columns: 1fr; gap: 20px; padding-bottom: 60px; }
+
+      .about-grid, .contact-wrapper, .footer-top { grid-template-columns: 1fr; gap: 40px; }
+      .services-grid { grid-template-columns: 1fr; }
+      .process-steps { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+      .process-steps::before { display: none; }
+      .why-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+
+    /* ──────────────── SCROLL ANIMATION ──────────────── */
+    .reveal {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1; transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <img src="Logo Verity.png" alt="Verity Research Consult Logo" />
+      <div class="nav-logo-text">
+        <span class="nav-logo-name">Verity Research Consult</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-glow-2"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Evidence-Based Research<br/>for <span>Academia and Practice</span>
+      </h1>
+      <p class="hero-tagline">
+        We deliver rigorous, data-driven research and analysis that empowers scholars, businesses, and organisations to make informed decisions and achieve meaningful impact.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn-primary">Explore Our Services ↓</a>
+        <a href="https://wa.me/233544444141" target="_blank" class="btn-outline">💬 WhatsApp Us</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="research-analyst.jpg" alt="Research Analyst at Work" />
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-number">BSc–PhD</div>
+        <div class="stat-label">Thesis Support</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Client Satisfaction</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Reliable</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-image-block reveal">
+        <div class="about-image-card">
+          <img src="Logo Verity.png" alt="Verity Research Consult" class="about-logo-big" />
+          <div class="about-card-sub">Verity Research Consult</div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <div class="section-label">About Us</div>
+        <h2 class="section-title">Research You Can Trust</h2>
+        <p>Verity Research Consult is a Ghana-based research consultancy founded on a commitment to rigour, integrity, and impact. We bridge the gap between complex data and actionable insight for individuals, institutions, and organisations.</p>
+        <p>Whether you are a postgraduate student navigating a dissertation, a company seeking market intelligence, or an NGO evaluating programme outcomes, we bring the analytical depth and methodological expertise to support you at every stage.</p>
+        <p>Our team combines academic training with real-world consulting experience, applying quantitative, qualitative, and mixed-methods approaches tailored to your specific research questions.</p>
+        <div class="about-pills">
+          <span class="pill">Quantitative Research</span>
+          <span class="pill">Qualitative Research</span>
+          <span class="pill">Academic Support</span>
+          <span class="pill">Business Research</span>
+          <span class="pill">Training & Workshops</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="services-intro">
+      <div>
+        <div class="section-label">What We Offer</div>
+        <h2 class="section-title">Our Services</h2>
+      </div>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card reveal" id="academic-research">
+        <div class="service-icon">🎓</div>
+        <h3>Academic Research Support</h3>
+        <p>Comprehensive support for scholars at all levels, including literature reviews, research design, manuscript writing, and journal submission preparation.</p>
+        <div class="service-tags">
+          <span class="stag">Universities</span>
+          <span class="stag">Individual Scholars</span>
+          <span class="stag">NGOs</span>
+        </div>
+      </div>
+
+      <div class="service-card reveal" id="thesis-support">
+        <div class="service-icon">📄</div>
+        <h3>Thesis & Dissertation Support</h3>
+        <p>End-to-end guidance for undergraduate, masters, and PhD students, covering proposal development, methodology, data collection, analysis, and final write-up.</p>
+        <div class="service-tags">
+          <span class="stag">BSc / HND</span>
+          <span class="stag">Masters</span>
+          <span class="stag">PhD</span>
+          <span class="stag">All Fields</span>
+        </div>
+      </div>
+
+      <div class="service-card reveal" id="data-analysis">
+        <div class="service-icon">📊</div>
+        <h3>Data Analysis</h3>
+        <p>Expert analysis using industry-leading statistical and qualitative software. We handle data cleaning, modelling, interpretation, and presentation-ready output.</p>
+        <div class="service-tags">
+          <span class="stag">Stata</span>
+          <span class="stag">R</span>
+          <span class="stag">Python</span>
+          <span class="stag">NVivo</span>
+          <span class="stag">SPSS</span>
+        </div>
+      </div>
+
+      <div class="service-card reveal" id="business-research">
+        <div class="service-icon">🏢</div>
+        <h3>Business Research</h3>
+        <p>Strategic research services for companies and entrepreneurs, including market studies, feasibility assessments, competitive analysis, and consumer insights to drive informed decisions.</p>
+        <div class="service-tags">
+          <span class="stag">Market Studies</span>
+          <span class="stag">Feasibility</span>
+          <span class="stag">Competitive Analysis</span>
+        </div>
+      </div>
+
+      <div class="service-card reveal" id="research-training">
+        <div class="service-icon">🏗️</div>
+        <h3>Research Training</h3>
+        <p>Practical workshops and training programmes for companies, university students, NGO staff, and development professionals seeking research skills for real-world application.</p>
+        <div class="service-tags">
+          <span class="stag">Workshops</span>
+          <span class="stag">Corporates</span>
+          <span class="stag">NGOs</span>
+          <span class="stag">Students</span>
+        </div>
+      </div>
+
+      <div class="service-card reveal" id="manuscript-drafting">
+        <div class="service-icon">✍️</div>
+        <h3>Manuscript Drafting</h3>
+        <p>Professional manuscript writing and editing services tailored to academic journals and publishers. We provide clear, compelling prose that communicates your research effectively.</p>
+        <div class="service-tags">
+          <span class="stag">Journal Articles</span>
+          <span class="stag">Book Chapters</span>
+          <span class="stag">Research Reports</span>
+          <span class="stag">Editing</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="why">
+    <div class="section-label">Why Choose Us</div>
+    <h2 class="section-title">The Verity Difference</h2>
+    <p class="section-subtitle">We combine methodological rigour with a deep understanding of the Ghanaian and African research landscape.</p>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <span class="why-num">01</span>
+        <div>
+          <h4>Rigorous Methodology</h4>
+          <p>Every project follows internationally recognised research standards, from design through to analysis and reporting, ensuring credible, defensible results.</p>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-num">02</span>
+        <div>
+          <h4>Local Context, Global Standards</h4>
+          <p>Based in Kumasi, we understand the Ghanaian and West African research environment while applying global best practices in every engagement.</p>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-num">03</span>
+        <div>
+          <h4>Multidisciplinary Expertise</h4>
+          <p>We work across disciplines, such as social sciences, public health, business, education, development studies, and more, adapting to each client's domain.</p>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-num">04</span>
+        <div>
+          <h4>Client-Centred Support</h4>
+          <p>We work closely with each client from inception to delivery, offering transparent timelines, clear communication, and personalised attention throughout.</p>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-num">05</span>
+        <div>
+          <h4>Confidentiality & Integrity</h4>
+          <p>All client data and research materials are handled with strict confidentiality and professional ethics. Your work is always protected.</p>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-num">06</span>
+        <div>
+          <h4>Timely Delivery</h4>
+          <p>We respect deadlines. Whether it's a dissertation submission or a business report, we plan and deliver within agreed timelines without compromise on quality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="section-label">How We Work</div>
+    <h2 class="section-title">Our Research Process</h2>
+    <p class="section-subtitle">A structured, collaborative approach that keeps you informed and in control at every step.</p>
+    <div class="process-steps">
+      <div class="step reveal">
+        <div class="step-circle">1</div>
+        <h4>Consultation</h4>
+        <p>We begin with a free discovery call to understand your research needs, objectives, and timelines.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-circle">2</div>
+        <h4>Proposal & Design</h4>
+        <p>We develop a tailored research plan, methodology, and timeline aligned to your goals.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-circle">3</div>
+        <h4>Data & Analysis</h4>
+        <p>We collect, clean, and analyse data using appropriate tools, keeping you updated throughout.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-circle">4</div>
+        <h4>Delivery & Review</h4>
+        <p>We present findings in a clear, professional report with time for feedback and revisions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">Reach Us</div>
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-subtitle">Ready to start your research journey? Reach out and we'll respond within 24 hours.</p>
+    <div class="contact-wrapper">
+      <div class="contact-info reveal">
+        <h3>Contact Information</h3>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div class="contact-item-text">
+              <strong>Email</strong>
+              <a href="mailto:verityresearchconsult@gmail.com">verityresearchconsult@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-item-text">
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:+233544444141">+233 544 444 141</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-item-text">
+              <strong>Location</strong>
+              <span>Kumasi, Ashanti Region, Ghana<br/>Digital Address: AT-1629-0981</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🌐</div>
+            <div class="contact-item-text">
+              <strong>Website</strong>
+              <a href="https://verityresearchconsult.github.io">verityresearchconsult.github.io</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-section">
+          <h4>Follow Us</h4>
+          <div class="socials">
+            <a href="https://www.instagram.com/verity_research_consult?igsh=ZnhmMTU1M2c3OHpi" target="_blank" class="social-link">📸 Instagram</a>
+            <a href="https://www.facebook.com/share/1DtRnNwz5J/" target="_blank" class="social-link">📘 Facebook</a>
+            <a href="https://www.linkedin.com/in/verity-research-consult/" target="_blank" class="social-link">💼 LinkedIn</a>
+            <a href="https://wa.me/233544444141" target="_blank" class="social-link">💬 WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form reveal">
+        <h3>Send Us a Message</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Kofi" />
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Mensah" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="you@example.com" />
+        </div>
+        <div class="form-group">
+          <label>WhatsApp Number</label>
+          <input type="tel" placeholder="+233 XX XXX XXXX" />
+        </div>
+        <div class="form-group">
+          <label>Service Needed</label>
+          <select>
+            <option value="">Select a service...</option>
+            <option>Thesis / Dissertation Support</option>
+            <option>Academic Research Support</option>
+            <option>Data Analysis</option>
+            <option>Business Research</option>
+            <option>Research Training / Workshop</option>
+            <option>Survey Design & Implementation</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Your Message</label>
+          <textarea placeholder="Tell us about your research needs, deadline, and any specific requirements..."></textarea>
+        </div>
+        <button class="btn-submit" onclick="submitForm()">Send Message →</button>
+        <p class="form-note">🔒 Your information is confidential. We respond within 24 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo" style="text-decoration:none;">
+          <img src="Logo Verity.png" alt="Verity Research Consult" style="height:48px;width:48px;object-fit:contain;" />
+          <div class="nav-logo-text">
+            <span class="nav-logo-name" style="font-size:1.1rem;">Verity Research Consult</span>
+            <span class="nav-logo-sub">Evidence-Based Research for Development</span>
+          </div>
+        </a>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#academic-research">Academic Research</a></li>
+          <li><a href="#thesis-support">Thesis Support</a></li>
+          <li><a href="#data-analysis">Data Analysis</a></li>
+          <li><a href="#business-research">Business Research</a></li>
+          <li><a href="#research-training">Research Training</a></li>
+          <li><a href="#manuscript-drafting">Manuscript Drafting</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#why">Why Choose Us</a></li>
+          <li><a href="#process">Our Process</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Connect</h5>
+        <ul>
+          <li><a href="https://www.instagram.com/verity_research_consult?igsh=ZnhmMTU1M2c3OHpi" target="_blank">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1DtRnNwz5J/" target="_blank">Facebook</a></li>
+          <li><a href="https://www.linkedin.com/in/verity-research-consult/" target="_blank">LinkedIn</a></li>
+          <li><a href="https://wa.me/233544444141" target="_blank">WhatsApp</a></li>
+          <li><a href="mailto:verityresearchconsult@gmail.com">Email Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Verity Research Consult. All rights reserved. · Kumasi, Ghana (AT-1629-0981)</span>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/233544444141" target="_blank" class="whatsapp-fab" title="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+  </a>
+
+  <script>
+    // Mobile menu
+    function toggleMenu() {
+      const links = document.getElementById('navLinks');
+      links.classList.toggle('open');
+    }
+
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, 80);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    revealEls.forEach(el => observer.observe(el));
+
+    // Form submit (WhatsApp redirect)
+    function submitForm() {
+      const name = document.querySelector('input[placeholder="Kofi"]').value ||
+                   document.querySelector('input[placeholder="Mensah"]').value;
+      const email = document.querySelector('input[type="email"]').value;
+      const service = document.querySelector('select').value;
+      const msg = document.querySelector('textarea').value;
+
+      if (!email && !msg) {
+        alert('Please fill in at least your email and message before sending.');
+        return;
+      }
+
+      const text = encodeURIComponent(
+        `Hello Verity Research Consult! 👋\n\nService Needed: ${service || 'Not specified'}\nEmail: ${email || 'Not provided'}\n\nMessage:\n${msg || 'No message provided.'}`
+      );
+      window.open(`https://wa.me/233544444141?text=${text}`, '_blank');
+    }
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('navbar');
+      if (window.scrollY > 60) {
+        nav.style.height = '60px';
+      } else {
+        nav.style.height = '72px';
+      }
+    });
+  </script>
+</body>
+</html>
